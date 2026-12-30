@@ -1,0 +1,51 @@
+# SkillSwap — Root .gitignore
+
+# ===== Java / Maven (backend) =====
+backend/target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+# ===== Node / Vite (frontend) =====
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+**/node_modules/
+**/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.local
+
+# ===== Secrets & Environment Variables =====
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+application-local.yml
+application-local.properties
+
+# ===== IDEs & Editors =====
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# ===== OS Metadata =====
+.DS_Store
+Thumbs.db
+desktop.ini
